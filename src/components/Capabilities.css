@@ -1,0 +1,297 @@
+/* ============================================================
+   CAPABILITIES
+   ============================================================ */
+
+.capabilities {
+  border-top: 1px solid var(--border);
+  position: relative;
+  height: 300vh;
+}
+
+.capabilities .container {
+  position: sticky;
+  top: 10vh;
+  height: max-content;
+}
+
+.capabilities__header {
+  margin-bottom: 56px;
+}
+
+.capabilities__body {
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: 2px;
+  background: var(--border);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+
+/* ============================================================
+   TABS
+   ============================================================ */
+
+.capabilities__tabs {
+  display: flex;
+  flex-direction: column;
+  background: var(--bg-card);
+  gap: 0;
+}
+
+.capabilities__tab {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  width: 100%;
+  padding: 24px 24px;
+  background: var(--bg-card);
+  border: none;
+  border-bottom: 1px solid var(--border);
+  cursor: pointer;
+  text-align: left;
+  font-family: var(--font-primary);
+  color: var(--text-muted);
+  transition: all var(--transition-fast);
+  position: relative;
+}
+
+.capabilities__tab:last-child {
+  border-bottom: none;
+}
+
+.capabilities__tab:hover {
+  background: var(--bg-card-hover);
+  color: var(--text-secondary);
+}
+
+.capabilities__tab--active {
+  background: var(--bg-elevated) !important;
+  color: var(--text-primary) !important;
+}
+
+.capabilities__tab--active::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: var(--accent);
+}
+
+.capabilities__tab-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  background: rgba(255,255,255,0.04);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  color: inherit;
+  flex-shrink: 0;
+  transition: all var(--transition-fast);
+}
+
+.capabilities__tab--active .capabilities__tab-icon {
+  background: var(--accent-glow);
+  border-color: var(--border-accent);
+  color: var(--accent);
+}
+
+.capabilities__tab-label {
+  flex: 1;
+  font-size: 13.5px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+.capabilities__tab-arrow {
+  color: inherit;
+  opacity: 0;
+  transform: translateX(-4px);
+  transition: all var(--transition-fast);
+}
+
+.capabilities__tab--active .capabilities__tab-arrow {
+  opacity: 1;
+  transform: translateX(0);
+  color: var(--accent);
+}
+
+/* ============================================================
+   PANEL
+   ============================================================ */
+
+.capabilities__panel {
+  background: var(--bg-elevated);
+  padding: 48px;
+  display: flex;
+  flex-direction: column;
+  animation: panelIn 0.3s ease;
+}
+
+@keyframes panelIn {
+  from { opacity: 0; transform: translateX(8px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+.capabilities__panel-icon {
+  width: 52px;
+  height: 52px;
+  background: var(--accent-glow);
+  border: 1px solid var(--border-accent);
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--accent);
+  margin-bottom: 24px;
+}
+
+.capabilities__panel-title {
+  font-size: 26px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--text-primary);
+  margin-bottom: 12px;
+}
+
+.capabilities__panel-desc {
+  font-size: 15px;
+  color: var(--text-secondary);
+  line-height: 1.7;
+  margin-bottom: 36px;
+  max-width: 440px;
+}
+
+.capabilities__skills {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+.capabilities__skill {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 16px 20px;
+  border-bottom: 1px solid var(--border);
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-secondary);
+  background: var(--bg-card);
+  transition: all var(--transition-fast);
+  animation: skillIn 0.4s ease both;
+}
+
+.capabilities__skill:last-child {
+  border-bottom: none;
+}
+
+.capabilities__skill:hover {
+  background: var(--bg-card-hover);
+  color: var(--text-primary);
+  padding-left: 24px;
+}
+
+@keyframes skillIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.capabilities__skill-dot {
+  width: 6px;
+  height: 6px;
+  background: var(--accent);
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+/* ============================================================
+   RESPONSIVE
+   ============================================================ */
+
+@media (max-width: 860px) {
+  .capabilities__body {
+    grid-template-columns: 1fr;
+    background: none;
+    border: none;
+    gap: 16px;
+  }
+  
+  .capabilities__tabs {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    gap: 0;
+  }
+  
+  .capabilities__tab {
+    border-bottom: 1px solid var(--border);
+    border-right: 1px solid var(--border);
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 20px;
+  }
+  
+  .capabilities__tab:nth-child(even) {
+    border-right: none;
+  }
+  
+  .capabilities__tab:nth-child(3),
+  .capabilities__tab:nth-child(4) {
+    border-bottom: none;
+  }
+  
+  .capabilities__tab--active::before {
+    top: 0;
+    bottom: auto;
+    left: 0;
+    right: 0;
+    width: auto;
+    height: 2px;
+  }
+  
+  .capabilities__tab-arrow {
+    display: none;
+  }
+  
+  .capabilities__panel {
+    padding: 32px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+  }
+}
+
+@media (max-width: 480px) {
+  .capabilities__tabs {
+    grid-template-columns: 1fr;
+  }
+  
+  .capabilities__tab {
+    flex-direction: row;
+    border-right: none;
+  }
+  
+  .capabilities__tab:nth-child(3),
+  .capabilities__tab:nth-child(4) {
+    border-bottom: 1px solid var(--border);
+  }
+  
+  .capabilities__tab:last-child {
+    border-bottom: none;
+  }
+  
+  .capabilities__panel {
+    padding: 24px;
+  }
+}

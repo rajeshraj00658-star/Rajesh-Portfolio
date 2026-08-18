@@ -1,0 +1,114 @@
+/* ============================================================
+   AWESOME SERIF — Self-hosted variable font @font-face
+   File  : /uploaded-files/AwesomeSerif-VAR.ttf
+           /uploaded-files/AwesomeSerifItalic-VAR.ttf
+   Axes  : wght 100–900 (full variable range)
+   Format: TrueType variable font — supported in all modern
+           browsers (Chrome 62+, Firefox 62+, Safari 11+,
+           Edge 17+, iOS Safari 11+, Chrome Android 62+)
+   ============================================================ */
+
+/* Upright */
+@font-face {
+  font-family: 'Awesome Serif';
+  src: url('/uploaded-files/AwesomeSerif-VAR.ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Italic */
+@font-face {
+  font-family: 'Awesome Serif';
+  src: url('/uploaded-files/AwesomeSerifItalic-VAR.ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* ============================================================
+   MARLINO FONT — Self-hosted @font-face declarations
+   Primary  : WOFF2 (Web-PS PostScript outlines — best quality)
+   Fallback : WOFF  (Web-TT TrueType outlines — broad compatibility)
+   Folder   : /uploaded-files/
+   ============================================================ */
+
+/* ── 100 Thin ─────────────────────────────────────────────── */
+@font-face {
+  font-family: 'Marlino';
+  src: url('/uploaded-files/Marlino-Thin.woff2') format('woff2'),
+       url('/uploaded-files/Marlino-Thin.woff')  format('woff');
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* ── 200 ExtraLight ───────────────────────────────────────── */
+@font-face {
+  font-family: 'Marlino';
+  src: url('/uploaded-files/Marlino-ExtraLight.woff2') format('woff2'),
+       url('/uploaded-files/Marlino-ExtraLight.woff')  format('woff');
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* ── 300 Light ────────────────────────────────────────────── */
+@font-face {
+  font-family: 'Marlino';
+  src: url('/uploaded-files/Marlino-Light.woff2') format('woff2'),
+       url('/uploaded-files/Marlino-Light.woff')  format('woff');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* ── 400 Regular ──────────────────────────────────────────── */
+@font-face {
+  font-family: 'Marlino';
+  src: url('/uploaded-files/Marlino-Regular.woff2') format('woff2'),
+       url('/uploaded-files/Marlino-Regular.woff')  format('woff');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* ── 500 Medium ───────────────────────────────────────────── */
+@font-face {
+  font-family: 'Marlino';
+  src: url('/uploaded-files/Marlino-Medium.woff2') format('woff2'),
+       url('/uploaded-files/Marlino-Medium.woff')  format('woff');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* ── 600 SemiBold ─────────────────────────────────────────── */
+@font-face {
+  font-family: 'Marlino';
+  src: url('/uploaded-files/Marlino-SemiBold.woff2') format('woff2'),
+       url('/uploaded-files/Marlino-SemiBold.woff')  format('woff');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* ── 700 Bold ─────────────────────────────────────────────── */
+@font-face {
+  font-family: 'Marlino';
+  src: url('/uploaded-files/Marlino-Bold.woff2') format('woff2'),
+       url('/uploaded-files/Marlino-Bold.woff')  format('woff');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* ── 800 ExtraBold ────────────────────────────────────────── */
+@font-face {
+  font-family: 'Marlino';
+  src: url('/uploaded-files/Marlino-ExtraBold.woff2') format('woff2'),
+       url('/uploaded-files/Marlino-ExtraBold.woff')  format('woff');
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}

@@ -1,0 +1,21 @@
+/* ============================================================
+   PLAYFAIR DISPLAY — Self-hosted variable font @font-face
+   ============================================================ */
+
+/* Upright */
+@font-face {
+  font-family: 'Playfair Display';
+  src: url('/uploaded-files/PlayfairDisplay-VariableFont_wght.ttf') format('truetype');
+  font-weight: 400 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Italic */
+@font-face {
+  font-family: 'Playfair Display';
+  src: url('/uploaded-files/PlayfairDisplay-Italic-VariableFont_wght.ttf') format('truetype');
+  font-weight: 400 900;
+  font-style: italic;
+  font-display: swap;
+}
